@@ -29,7 +29,7 @@ def afficher_menu(personne):
 
 
 
-    def main():
+def main():
         print("Mon arbre généalogique")
         prenom = demander_prenom("Ton prénom : ")
         racine = arbre.arbre(prenom)
